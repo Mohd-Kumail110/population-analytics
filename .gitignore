@@ -1,0 +1,9 @@
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+backend/.env
+backend/*.db
+backend/data/*.csv
+backend/models/*.joblib
+backend/models/metrics.json
